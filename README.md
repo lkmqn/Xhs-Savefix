@@ -1,5 +1,18 @@
 # XHS SaveFix · 小红书解除「作者关闭保存」+ 去水印
 
+小红书解除「作者关闭保存」的极简 LSPosed 模块 (com.xingin.xhs)，含完整逆向思路。仅供学习研究。
+
+## Table of contents
+
+- [原理（一段话）](#原理一段话)
+- [适用](#适用)
+- [安装使用](#安装使用)
+- [自行构建](#自行构建)
+- [赞赏](#赞赏)
+- [免责声明](#免责声明)
+
+---
+
 一个极简 LSPosed 模块：解除小红书（`com.xingin.xhs`）笔记图片的「作者已关闭下载/保存」限制，并让保存到相册的图片**不带水印**（作者水印 + 「AI生成」标签都不叠）。
 
 > 仅供个人学习与逆向研究使用。请尊重原作者版权与平台规则，勿用于侵权或商业用途。
@@ -63,6 +76,10 @@ ANDROID_HOME=~/Android/Sdk ./build.sh
 
 本项目为逆向学习产物，仅在使用者自有设备上解除客户端 UI 限制，不修改、不访问小红书服务器，不涉及账号或数据破解。是否保存、如何使用所保存的内容由使用者自行承担法律与道德责任，作者不对任何滥用负责。
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-[MIT](LICENSE)
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
